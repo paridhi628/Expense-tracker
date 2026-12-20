@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="heading">
+        <div class="h">
+            <img src="images/logo.png" alt="money-mate logo">
+            <div>
+            <h1>Money<span>Mate</span> </h1>
+            <h2>Income & Expense Tracker</h2>
+        </div>
+        </div>
+        <div class="export">
+            <button id="exportBtn">Export CSV</button>
+        </div>
+    </nav>
+    <main>
+        <section class="summary">
+     <div class="summary-container">
+        <div class="card income-card">
+       <img src="images/money-bag-icon.jpg" alt="income">
+       <div class="card-info"> 
+       <h2>Total Income</h2>
+       <p id="totalIncome">₹0</p>
+       </div> 
+    </div>
+    <div class="card expense-card">
+        <img src="images/expense icon.png" >
+        <div class="card-info">
+        <h2>Total Expenses</h2>
+        <p id="totalExpenses">₹0</p>
+        </div>
+    </div>
+    <div class="card balance-card">
+        <img src="images/balance icon 2.png">
+        <div class="card-info">
+        <h2>Balance</h2>
+        <p id="balance">₹0</p>
+        </div>
+    </div>
+    </div>
+    </section>
+    <div class="dashboard-content">
+    <section class="transaction">
+        <h2>Add New Transaction</h2>
+        <form action="">
+            <div class="form-group wide">
+            <label for="description">Description</label>
+            <input type="text" id="description" placeholder="e.g.Groceries" required>
+            </div>
+            <div class="form-group wide">
+            <label for="amount">Amount</label>
+            <input type="number" id="amount" placeholder="0.00" min="0.01" step="any" required>
+            </div>
+            <div class="form-group third">
+             <label for="type">Transaction Types</label>
+             <select id="type" required>
+                <option value="">Select Type</option>
+                <option value="income">Income</option>
+                <option value="expense">Expenses</option>
+             </select>
+             </div>
+             <div class="form-group third">
+             <label for="category">Category</label>
+        <select id="category" required>
+        <option value="">Select Category</option>
+        <option value="food">Food</option>
+        <option value="shopping">Shopping</option>
+         <option value="travel">Travel</option>
+        <option value="bills">Bills</option>
+       <option value="salary">Salary</option>
+        <option value="other">Other</option>
+        </select> 
+        </div>
+        <div class="form-group third">
+        <label for="date">Date</label>
+        <input type="date" id="date" placeholder="Enter date" required>
+        </div>
+        <button type="submit" class="add-btn">Add Transaction +</button>
+        </form>
+    </section>
+    <section class="spending">
+        <h2>Spending By Category</h2>
+        <div class="chart-container">
+      <canvas id="categoryChart"></canvas>
+      </div>
+    </section>
+    <section class="converter">
+        <h2>Currency Converter</h2>
+        <div class="converter-box">
+    <label for="fromCurrency">From</label>
+    <select id="fromCurrency">
+        <option value="INR">INR - Indian Rupee</option>
+        <option value="USD">USD - US Dollar</option>
+        <option value="EUR">EUR - Euro</option>
+    </select>
+
+    <label for="toCurrency">To</label>
+    <select id="toCurrency">
+        <option value="USD">USD - US Dollar</option>
+        <option value="INR">INR - Indian Rupee</option>
+        <option value="EUR">EUR - Euro</option>
+    </select>
+
+    <label for="convertAmount">Amount</label>
+    <input type="number" id="convertAmount" placeholder="Enter amount">
+
+    <button type="button" id="convertBtn">Convert</button>
+   </div>
+    </section>
+    </div>
+    <section class="history">
+    <h2>Transaction History</h2>
+    <div class="filter-box">
+    <label for="filterType">Filter Transactions:</label>
+    <select id="filterType">
+        <option value="all">All Transactions</option>
+        <option value="income">Income</option>
+        <option value="expense">Expenses</option>
+    </select>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th>Type</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="transactionList">
+        </tbody>
+    </table>
+  </section>
+   </main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

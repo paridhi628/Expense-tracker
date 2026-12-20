@@ -1,0 +1,303 @@
+.heading {
+    background-color: rgb(159, 105, 209);
+    padding: 15px 30px;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.h h1{
+    color: aliceblue;
+    margin-bottom: 0px;
+}
+.h h1 span{
+    color: rgb(49, 7, 89);
+}
+.h h2{
+    color: aliceblue;
+    font-size: 16px;
+    margin-top: 0;
+}
+.card img{
+    width: 60px;
+    height:60px;
+    object-fit: contain;
+}
+.card{
+   display: flex;
+   min-height: 120px;
+   align-items: center;
+   gap:15px;
+   padding: 20px;
+   flex:1;
+   border-radius: 15px;
+   background-color: white;
+}
+.summary-container{
+    display:flex;
+    gap:25px;
+    margin:30px 4%;
+}
+.income-card{
+    background-color: rgb(221, 248, 236);
+}
+.expense-card{
+    background-color: rgb(252, 226, 232);
+}
+.balance-card{
+    background-color: rgb(89, 48, 185);
+    color: white;
+}
+.card h2{
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.card p{
+    font-size: 22px;
+    font-weight: bold;
+}
+.h img{
+    width: 60px;
+    height:60px;
+    object-fit: contain;
+}
+.h{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.export button {
+    background-color: rgb(159, 105, 209);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.export button:hover {
+    background-color: rgb(125, 70, 185);
+}
+.transaction {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    min-width: 0;
+}
+.transaction form {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+.wide {
+    grid-column: span 3;
+}
+
+.third {
+    grid-column: span 2;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.add-btn {
+    grid-column: span 6;
+    background-color: rgb(139, 92, 246);
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: rgb(115, 70, 220);
+}
+.transaction h2,
+.spending h2,
+.converter h2 {
+    background-color: rgb(89, 48, 185);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1.4fr 1.1fr 0.8fr;
+    gap: 15px;
+    margin: 30px 2%;
+    align-items: stretch;
+}
+.spending,
+.converter {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    min-height: 350px;
+}
+.chart-container {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.converter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.converter-box label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+.converter-box select,
+.converter-box input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.converter-box button {
+    background-color: rgb(139, 92, 246);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.history {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 30px 2%;
+    overflow-x: auto;
+}
+
+.history h2 {
+    background-color: rgb(89, 48, 185);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.history table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history th,
+.history td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.history th {
+    background-color: rgb(239, 232, 255);
+    color: rgb(75, 45, 130);
+}
+@media (max-width: 768px) {
+
+    .heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .summary-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction form {
+        grid-template-columns: 1fr;
+    }
+
+    .wide,
+    .third {
+        grid-column: span 1;
+    }
+
+    .add-btn {
+        grid-column: span 1;
+    }
+
+    .history {
+        overflow-x: auto;
+    }
+}
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .dashboard-content {
+        grid-template-columns: minmax(0, 1fr);
+        margin: 20px 4%;
+    }
+
+    .summary-container {
+        margin: 20px 4%;
+    }
+
+    .transaction,
+    .spending,
+    .converter {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+.history td button {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin: 3px;
+    font-size: 13px;
+}
+
+.history td button:first-child {
+    background-color: rgb(89, 48, 185);
+}
+
+.history td button:last-child {
+    background-color: rgb(220, 53, 69);
+}
+
+.history td button:hover {
+    opacity: 0.8;
+}
