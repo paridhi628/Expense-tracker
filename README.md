@@ -44,3 +44,22 @@ Paridhi
 ## GitHub Repository
 https://github.com/paridhi628/Expense-tracker
 
+## Screenshots
+
+### Desktop View
+
+![Desktop 1](Screenshots/Desktopview/desktop1.png)
+
+![Desktop 2](Screenshots/Desktopview/desktop2.png)
+
+![Desktop 3](Screenshots/Desktopview/desktop3.png)
+
+### Mobile View
+
+![Mobile 1](Screenshots/MobileView/mobile1.png)
+
+![Mobile 2](Screenshots/MobileView/mobile2.png)
+
+![Mobile 3](Screenshots/MobileView/mobile3.png)
+
+![Mobile 4](Screenshots/MobileView/mobile4.png)
